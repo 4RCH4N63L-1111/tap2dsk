@@ -112,3 +112,12 @@ python3 -m unittest test_tap2dsk
 These cover the Python version only. The C version was checked by comparing it
 with the Python version on randomly generated tapes and disks: the disk files
 and exit codes matched every time.
+
+## Licence
+
+Copyright (C) 2026 4RCH4N63L-1111
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License, version 3 or (at your option) any
+later version. It comes with no warranty. See [LICENSE](LICENSE) for the full
+text.

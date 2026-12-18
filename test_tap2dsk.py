@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Copyright (C) 2026 4RCH4N63L-1111
 """Run with: python3 -m unittest test_tap2dsk"""
 import contextlib
 import io

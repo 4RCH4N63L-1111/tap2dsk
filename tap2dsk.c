@@ -1,4 +1,7 @@
 /*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * Copyright (C) 2026 4RCH4N63L-1111
+ *
  * tap2dsk - convert ZX Spectrum .tap files to Spectrum +3 .dsk images.
  *
  * Every TAP is validated before anything is written: each data block must be
